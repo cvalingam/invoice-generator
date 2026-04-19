@@ -91,3 +91,36 @@ body {
   letter-spacing: 0.8px;
   margin-bottom: 8px;
 }
+
+/* ─── Tablet (≤ 1024px) ───────────────────────────────────── */
+@media (max-width: 1024px) {
+  .app-body {
+    grid-template-columns: 1fr;
+  }
+
+  .form-panel {
+    max-height: none;
+    position: static;
+  }
+}
+
+/* ─── Mobile (≤ 600px) ────────────────────────────────────── */
+@media (max-width: 600px) {
+  .app-header {
+    padding: 10px 14px;
+  }
+
+  .app-title {
+    font-size: 1rem;
+  }
+
+  .download-btn {
+    padding: 7px 14px;
+    font-size: 12px;
+  }
+
+  .app-body {
+    padding: 12px;
+    gap: 14px;
+  }
+}

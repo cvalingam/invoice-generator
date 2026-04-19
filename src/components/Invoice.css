@@ -2,10 +2,18 @@
 .invoice {
   background: #fff;
   width: 794px;
+  min-width: 794px;
   border: 1px solid #000;
   font-family: Arial, sans-serif;
   font-size: 12px;
   color: #000;
+}
+
+/* On small screens the preview scrolls horizontally */
+@media (max-width: 860px) {
+  .invoice {
+    font-size: 11px;
+  }
 }
 
 /* ─── Title ───────────────────────────────────────────────── */

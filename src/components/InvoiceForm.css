@@ -55,11 +55,18 @@
 .field-row {
   display: flex;
   gap: 8px;
+  flex-wrap: wrap;
 }
 
 .field-row .field {
   flex: 1;
-  min-width: 0;
+  min-width: 120px;
+}
+
+@media (max-width: 400px) {
+  .field-row .field {
+    flex: 1 1 100%;
+  }
 }
 
 /* ─── Item Block ──────────────────────────────────────────── */
