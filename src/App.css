@@ -1,0 +1,93 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #e5eaf3;
+  font-family: Arial, sans-serif;
+}
+
+/* ─── App Shell ───────────────────────────────────────────── */
+.app {
+  min-height: 100vh;
+}
+
+/* ─── Header ──────────────────────────────────────────────── */
+.app-header {
+  background: #1a3c6e;
+  color: #fff;
+  padding: 12px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+}
+
+.app-title {
+  margin: 0;
+  font-size: 1.15rem;
+  font-weight: bold;
+  letter-spacing: 0.4px;
+}
+
+.download-btn {
+  background: #28a745;
+  color: #fff;
+  border: none;
+  padding: 8px 22px;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s, opacity 0.2s;
+}
+
+.download-btn:hover:not(:disabled) {
+  background: #218838;
+}
+
+.download-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ─── Body Layout ─────────────────────────────────────────── */
+.app-body {
+  display: grid;
+  grid-template-columns: 370px 1fr;
+  gap: 20px;
+  padding: 20px;
+  max-width: 1380px;
+  margin: 0 auto;
+  align-items: start;
+}
+
+/* ─── Form Panel ──────────────────────────────────────────── */
+.form-panel {
+  background: #fff;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  max-height: calc(100vh - 68px);
+  overflow-y: auto;
+  position: sticky;
+  top: 68px;
+}
+
+/* ─── Preview Panel ───────────────────────────────────────── */
+.preview-panel {
+  overflow-x: auto;
+}
+
+.preview-label {
+  font-size: 11px;
+  font-weight: bold;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: 8px;
+}

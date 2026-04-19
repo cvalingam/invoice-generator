@@ -1,0 +1,322 @@
+/* ─── Outer container ─────────────────────────────────────── */
+.invoice {
+  background: #fff;
+  width: 794px;
+  border: 1px solid #000;
+  font-family: Arial, sans-serif;
+  font-size: 12px;
+  color: #000;
+}
+
+/* ─── Title ───────────────────────────────────────────────── */
+.inv-title {
+  text-align: center;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 6px 10px;
+  border-bottom: 1px solid #000;
+}
+
+/* ─── Company Header ──────────────────────────────────────── */
+.inv-header {
+  display: flex;
+  align-items: flex-start;
+  border-bottom: 1px solid #000;
+  padding: 10px 12px;
+}
+
+.inv-header-spacer {
+  flex: 0 0 160px;
+}
+
+.inv-company {
+  flex: 1;
+  text-align: center;
+}
+
+.inv-company-name {
+  color: #003399;
+  font-size: 13px;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.inv-company-addr {
+  font-size: 11px;
+  color: #333;
+  margin: 2px 0;
+}
+
+.inv-no-inline {
+  display: none; /* shown in barcode area instead */
+}
+
+.inv-barcode-area {
+  flex: 0 0 160px;
+  text-align: center;
+}
+
+.barcode-svg {
+  width: 150px;
+  height: 50px;
+}
+
+.inv-barcode-label {
+  font-size: 9px;
+  margin-top: 2px;
+}
+
+/* ─── "To" Section ────────────────────────────────────────── */
+.inv-to-section {
+  border-bottom: 1px solid #000;
+  padding: 8px 12px;
+  min-height: 80px;
+}
+
+.inv-to-label {
+  font-weight: bold;
+  font-size: 12px;
+  margin-bottom: 6px;
+}
+
+.inv-to-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.inv-client {
+  flex: 1;
+  padding-right: 20px;
+}
+
+.inv-client-name {
+  font-weight: bold;
+  font-size: 12px;
+  margin-bottom: 3px;
+}
+
+.inv-client-addr {
+  font-size: 11px;
+  margin: 1px 0;
+  color: #333;
+}
+
+.inv-meta {
+  min-width: 240px;
+  padding-top: 6px;
+}
+
+.inv-meta-row {
+  display: flex;
+  align-items: center;
+  margin: 5px 0;
+  font-size: 11px;
+}
+
+.inv-meta-key {
+  min-width: 90px;
+  font-weight: 500;
+}
+
+.inv-meta-sep {
+  margin: 0 6px;
+}
+
+.inv-meta-val {
+  font-weight: 600;
+}
+
+/* ─── Items Table ─────────────────────────────────────────── */
+.inv-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.inv-table th {
+  border: 1px solid #000;
+  padding: 4px 4px;
+  font-size: 10.5px;
+  text-align: center;
+  font-weight: bold;
+  background: #f5f5f5;
+}
+
+.inv-table td {
+  border: 1px solid #000;
+  padding: 4px 5px;
+  font-size: 11px;
+  vertical-align: middle;
+}
+
+.col-ord      { width: 13%; }
+.col-form     { width: 9%;  }
+.col-product  { width: 16%; }
+.col-notation { width: 28%; }
+.col-units    { width: 6%;  }
+.col-rate     { width: 10%; }
+.col-discount { width: 9%;  }
+.col-total    { width: 9%;  }
+
+.text-center { text-align: center; }
+.text-right  { text-align: right;  }
+
+.notation-cell {
+  padding: 0;
+}
+
+.notation-top {
+  padding: 3px 4px;
+  min-height: 18px;
+  text-align: center;
+}
+
+.notation-divider {
+  border-top: 1px solid #000;
+}
+
+.notation-bottom {
+  padding: 3px 4px;
+  min-height: 18px;
+  text-align: center;
+}
+
+.patient-empty-cell {
+  border: 1px solid #000;
+}
+
+.patient-row {
+  font-weight: bold;
+  font-size: 11px;
+  text-align: center;
+  border: 1px solid #000;
+}
+
+.empty-row td {
+  height: 30px;
+}
+
+/* ─── Totals Area ─────────────────────────────────────────── */
+.inv-totals-area {
+  display: flex;
+  justify-content: flex-end;
+  border-bottom: 1px solid #000;
+}
+
+.inv-totals-table {
+  border-collapse: collapse;
+}
+
+.inv-totals-table td {
+  padding: 2px 8px;
+  font-size: 11px;
+}
+
+.totals-label {
+  text-align: right;
+  padding-right: 12px;
+  font-weight: 500;
+}
+
+.totals-value {
+  text-align: right;
+  min-width: 75px;
+  border-left: 1px solid #999;
+}
+
+/* ─── Amount in Words Row ─────────────────────────────────── */
+.inv-amount-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #000;
+  padding: 5px 12px;
+}
+
+.inv-amount-words {
+  font-size: 11px;
+  flex: 1;
+}
+
+.inv-net-amount {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+  font-size: 11px;
+  border-left: 1px solid #000;
+  padding-left: 12px;
+  margin-left: 10px;
+}
+
+.net-label {
+  white-space: nowrap;
+}
+
+.net-value {
+  min-width: 75px;
+  text-align: right;
+}
+
+/* ─── Bank Details Section ────────────────────────────────── */
+.inv-bank-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 10px 12px;
+  border-bottom: 1px solid #000;
+  min-height: 100px;
+}
+
+.inv-bank-details {
+  flex: 1;
+  font-size: 11px;
+}
+
+.bank-title {
+  font-weight: bold;
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.inv-bank-details > div {
+  margin: 3px 0;
+}
+
+.inv-qr-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  margin: 0 16px;
+}
+
+.inv-signatory {
+  min-width: 190px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 11px;
+}
+
+.sig-company {
+  line-height: 1.4;
+}
+
+.sig-space {
+  flex: 1;
+  min-height: 40px;
+}
+
+.sig-text {
+  margin-top: 4px;
+}
+
+/* ─── Footer ──────────────────────────────────────────────── */
+.inv-footer {
+  text-align: center;
+  font-size: 11px;
+  padding: 6px;
+  color: #444;
+}
